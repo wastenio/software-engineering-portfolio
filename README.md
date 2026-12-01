@@ -38,6 +38,10 @@ Vitrine profissional de engenharia de software com foco em desenvolvimento backe
 
 ## Estudos de caso
 
+| Projeto | Participação | Estado | Documentação |
+| --- | --- | --- | --- |
+| FitTrack Pro | Idealizador e desenvolvedor principal | MVP funcional em desenvolvimento contínuo | [Estudo de caso](projects/fittrack-pro/README.md) — React Native, Expo e Supabase; código-fonte privado |
+
 Novos estudos serão adicionados após revisão técnica e autorização de divulgação. Nenhum resultado de teste, métrica ou estado de produção é presumido.
 
 ## Padrões de documentação
