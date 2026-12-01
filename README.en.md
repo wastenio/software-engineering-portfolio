@@ -38,6 +38,10 @@ A professional software engineering showcase focused on backend and full-stack d
 
 ## Case studies
 
+| Project | Role | Status | Documentation |
+| --- | --- | --- | --- |
+| FitTrack Pro | Creator and Lead Developer | Functional MVP under active development | [Case study](projects/fittrack-pro/README.en.md) — React Native, Expo and Supabase; private source code |
+
 New case studies will be added after technical review and disclosure approval. Test outcomes, metrics and production status are not assumed.
 
 ## Documentation standards
