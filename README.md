@@ -41,6 +41,7 @@ Vitrine profissional de engenharia de software com foco em desenvolvimento backe
 | Projeto | Participação | Estado | Documentação |
 | --- | --- | --- | --- |
 | FitTrack Pro | Idealizador e desenvolvedor principal | MVP funcional em desenvolvimento contínuo | [Estudo de caso](projects/fittrack-pro/README.md) — React Native, Expo e Supabase; código-fonte privado |
+| Perícia Grafotécnica AI | Idealizador, proprietário, arquiteto de software e desenvolvedor Full Stack | Em desenvolvimento — produção não autorizada (NO-GO) | [Estudo de caso](projects/pericia-grafotecnica-ai/README.md) — Java, Spring Boot, Angular e PostgreSQL; arquitetura modular, segurança, integridade documental, governança técnica e IA responsável; código-fonte privado |
 
 Novos estudos serão adicionados após revisão técnica e autorização de divulgação. Nenhum resultado de teste, métrica ou estado de produção é presumido.
 
