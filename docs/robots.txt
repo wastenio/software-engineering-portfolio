@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wastenio.github.io/software-engineering-portfolio/sitemap.xml
